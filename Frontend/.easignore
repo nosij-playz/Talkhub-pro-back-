@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+.git/
+*.log
+.env
+*.pem
+.DS_Store
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.provisionprofile

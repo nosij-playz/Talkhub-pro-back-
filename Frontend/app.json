@@ -1,0 +1,18 @@
+{
+  "plugins": [],
+  "extra": {
+    "eas": {
+      "projectId": "ddeb8916-3b23-4896-ab4d-bca33b98ed64"
+    }
+  },
+  "expo": {
+    "android": {
+      "package": "com.astroboy1234.chatfrontend"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ddeb8916-3b23-4896-ab4d-bca33b98ed64"
+      }
+    }
+  }
+}

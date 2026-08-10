@@ -1,0 +1,61 @@
+@"
+# dependencies
+node_modules/
+.expo/
+.pnp/
+.pnp.js
+
+# React Native / Expo build output
+android/
+ios/
+build/
+dist/
+.webpack/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.provisionprofile
+
+# logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# testing
+coverage/
+
+# temporary files
+*.tmp
+*.temp
+
+# EAS build
+eas-build-local-nodejs/
+.eas-build/
+
+# Expo
+.expo-shared/
+.expo-internal/
+.expo/types/
+.expo/metro-exports/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

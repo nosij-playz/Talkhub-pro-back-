@@ -1,0 +1,18 @@
+export const Colors = {
+  primary: '#075E54',
+  primaryDark: '#054740',
+  primaryLight: '#128C7E',
+  secondary: '#25D366',
+  background: '#F5F5F5',
+  white: '#FFFFFF',
+  black: '#000000',
+  gray: '#9E9E9E',
+  lightGray: '#E0E0E0',
+  darkGray: '#616161',
+  error: '#FF3B30',
+  success: '#34C759',
+  warning: '#FF9500',
+  info: '#007AFF',
+  shadow: 'rgba(0,0,0,0.1)',
+  overlay: 'rgba(0,0,0,0.5)',
+};
